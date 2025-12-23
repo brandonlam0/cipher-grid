@@ -1,0 +1,39 @@
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+  padding: 32px 20px 48px;
+}
+
+.app-shell::before,
+.app-shell::after {
+  content: '';
+  position: absolute;
+  width: 520px;
+  height: 520px;
+  border-radius: 50%;
+  filter: blur(0px);
+  opacity: 0.5;
+  z-index: 0;
+}
+
+.app-shell::before {
+  top: -220px;
+  left: -120px;
+  background: radial-gradient(circle, rgba(255, 176, 107, 0.6), rgba(255, 176, 107, 0));
+}
+
+.app-shell::after {
+  bottom: -240px;
+  right: -120px;
+  background: radial-gradient(circle, rgba(82, 193, 174, 0.55), rgba(82, 193, 174, 0));
+}
+
+.app-shell > * {
+  position: relative;
+  z-index: 1;
+}
